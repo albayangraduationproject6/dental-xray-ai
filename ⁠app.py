@@ -23,6 +23,13 @@ st.markdown(
     .stMarkdown h1, .stMarkdown h2, .stMarkdown h3 {
         color: #0F172A !important;
     }
+        /* جعل كلمة Upload داخل زر الرفع بيضاء وواضحة */
+    [data-testid="stFileUploaderDropzone"] button,
+    [data-testid="stFileUploaderDropzone"] button * {
+        color: #FFFFFF !important;
+    }
+
+
 
     /* تسميات السلايدرات والقوائم المنسدلة وحقول الإدخال */
     [data-testid="stWidgetLabel"],
