@@ -16,6 +16,34 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+        /* العنوان الرئيسي وكل العناوين */
+    h1, h2, h3, h4, h5, h6,
+    [data-testid="stHeading"],
+    [data-testid="stHeading"] *,
+    .stMarkdown h1, .stMarkdown h2, .stMarkdown h3 {
+        color: #0F172A !important;
+    }
+
+    /* تسميات السلايدرات والقوائم المنسدلة وحقول الإدخال */
+    [data-testid="stWidgetLabel"],
+    [data-testid="stWidgetLabel"] *,
+    .stSlider label, .stSelectbox label, .stFileUploader label {
+        color: #0F172A !important;
+    }
+
+    /* نص الحدود والملفات المسموحة داخل صندوق الرفع */
+    [data-testid="stFileUploaderDropzone"] small,
+    [data-testid="stFileUploaderDropzone"] span,
+    [data-testid="stFileUploaderDropzone"] div {
+        color: #1E293B !important;
+    }
+
+    /* الحفاظ على لون أزرار الرفع والقوائم الداكنة واضحاً */
+    [data-testid="stFileUploaderDropzone"] button,
+    [data-testid="stSelectbox"] div[data-baseweb="select"] * {
+        color: #FFFFFF !important;
+    }
+
         @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
 
         html, body, [class*="css"] {
